@@ -1,0 +1,578 @@
+{
+ "block-01": {
+  "out": "block_t01",
+  "turn": 90,
+  "storeys": 6,
+  "height": 18.8,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "brown brick, loggias, two shuttered shops"
+ },
+ "block-02": {
+  "out": "block_t02",
+  "turn": 180,
+  "storeys": 8,
+  "height": 24.6,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "8-storey panel slab; balcony front is busy/crumpled at 8k tris"
+ },
+ "block-03": {
+  "out": "block_t03",
+  "turn": 180,
+  "storeys": 5,
+  "height": 19.9,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "ochre, black tin roof"
+ },
+ "block-04": {
+  "out": "block_t04",
+  "turn": 180,
+  "storeys": 6,
+  "height": 18.8,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "sage green, glazed balconies"
+ },
+ "block-05": {
+  "out": "block_t05",
+  "turn": 180,
+  "storeys": 7,
+  "height": 21.7,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "red brick over colonnade arcade"
+ },
+ "block-06": {
+  "out": "block_t06",
+  "turn": 0,
+  "storeys": 6,
+  "height": 18.8,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "trim": 0.6,
+  "tall": 0.15,
+  "note": "corner model with a rounded corner; a ~2 m snow apron stays in front (trim could not remove it cleanly)"
+ },
+ "block-07": {
+  "out": "block_t07",
+  "turn": 0,
+  "storeys": 7,
+  "height": 21.7,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "trim": 0.3,
+  "tall": 0.08,
+  "tall_top": 0.15,
+  "note": "corner model, grey panel; apron trimmed"
+ },
+ "block-08": {
+  "out": "block_t08",
+  "turn": 0,
+  "storeys": 5,
+  "height": 21.4,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "corner model, pink plaster, bay tower on one front corner"
+ },
+ "block-09": {
+  "out": "block_t09",
+  "turn": 0,
+  "storeys": 8,
+  "height": 24.6,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "dark brick 8 storeys, 43 m wide: only fits the widest plots unscaled"
+ },
+ "block-10": {
+  "out": "block_t10",
+  "turn": 180,
+  "storeys": 12,
+  "height": 36.2,
+  "depth": [
+   13,
+   22
+  ],
+  "tris": 8000,
+  "note": "tower, 12 storeys, entrance hall at the front"
+ },
+ "block-11": {
+  "out": "block_t11",
+  "turn": 90,
+  "storeys": 14,
+  "height": 42.0,
+  "depth": [
+   13,
+   22
+  ],
+  "tris": 8000,
+  "note": "tower, 14 storeys, entrance canopy"
+ },
+ "block-12": {
+  "out": "block_t12",
+  "turn": 0,
+  "storeys": 13,
+  "height": 39.1,
+  "depth": [
+   13,
+   22
+  ],
+  "tris": 8000,
+  "note": "tower, 13 storeys, snow heaps at base"
+ },
+ "block-13": {
+  "out": "block_t13",
+  "turn": 180,
+  "storeys": 5,
+  "height": 19.4,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "zigzag bays, hip roof"
+ },
+ "block-14": {
+  "out": "block_t14",
+  "turn": 0,
+  "storeys": 6,
+  "height": 22.3,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "v2 redo; grey not beige plaster; gable porthole windows on the sides"
+ },
+ "block-15": {
+  "out": "block_t15",
+  "turn": 90,
+  "storeys": 5,
+  "height": 20.9,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "red-brown brick, tile roof, dormers (strong)"
+ },
+ "block-16": {
+  "out": "block_t16",
+  "turn": -90,
+  "storeys": 6,
+  "height": 18.8,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "gallery access; galleries read poorly (weakest block)"
+ },
+ "block-17": {
+  "out": "block_t17",
+  "turn": 90,
+  "storeys": 8,
+  "height": 24.6,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "ribbed panels, garage doors"
+ },
+ "block-18": {
+  "out": "block_t18",
+  "turn": 0,
+  "storeys": 7,
+  "height": 21.7,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "mustard panels, orange balconies (strong)"
+ },
+ "block-19": {
+  "out": "block_t19",
+  "turn": 0,
+  "storeys": 6,
+  "height": 18.8,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "grey-blue, bay windows, shops"
+ },
+ "block-20": {
+  "out": "block_t20",
+  "turn": -90,
+  "storeys": 5,
+  "height": 15.9,
+  "depth": [
+   13,
+   16
+  ],
+  "tris": 8000,
+  "note": "brick infill with arched gateway"
+ },
+ "place-baths": {
+  "out": "baths",
+  "turn": 0,
+  "tris": 12000,
+  "fit": [
+   60,
+   32
+  ],
+  "height": 15,
+  "note": "height capped at 15 m"
+ },
+ "place-carwash": {
+  "out": "carwash",
+  "turn": 90,
+  "tris": 8000,
+  "length": 18,
+  "note": "v2; long low hall with 4 bays, kept its proportions (18 x 6.3) inside the 18 x 12 plot"
+ },
+ "place-petrol": {
+  "out": "petrol",
+  "turn": 180,
+  "tris": 8000,
+  "fit": [
+   30,
+   22
+  ],
+  "note": "v2; whole forecourt slab included"
+ },
+ "place-supermarket": {
+  "out": "supermarket",
+  "turn": 0,
+  "tris": 10000,
+  "fit": [
+   40,
+   28
+  ],
+  "height": 7,
+  "note": "v2; height capped 7 m"
+ },
+ "place-gym": {
+  "out": "gym",
+  "turn": 90,
+  "tris": 8000,
+  "length": 16,
+  "note": "ground-floor place in the layout; baked as a 16 m standalone 2-storey workshop"
+ },
+ "place-youthclub": {
+  "out": "youth_club",
+  "turn": 0,
+  "tris": 8000,
+  "fit": [
+   22,
+   14
+  ],
+  "note": ""
+ },
+ "place-clinic": {
+  "out": "clinic",
+  "turn": 0,
+  "tris": 8000,
+  "length": 22,
+  "note": "ground-floor place in the layout; baked standalone 22 m"
+ },
+ "place-busterminal": {
+  "out": "bus_terminal",
+  "turn": 0,
+  "tris": 10000,
+  "fit": [
+   56,
+   24
+  ],
+  "height": 6,
+  "note": "v2; canopy, height capped 6 m"
+ },
+ "place-kvistyard": {
+  "out": "kvist_yard",
+  "turn": 180,
+  "tris": 12000,
+  "length": 40,
+  "note": "gate and fence face the street; kept proportions (40 x 27)"
+ },
+ "place-lab-small": {
+  "out": "lab_small",
+  "turn": 90,
+  "tris": 6000,
+  "fit": [
+   16,
+   12
+  ],
+  "note": ""
+ },
+ "place-lab-medium": {
+  "out": "lab_medium",
+  "turn": 90,
+  "tris": 8000,
+  "fit": [
+   30,
+   20
+  ],
+  "height": 14,
+  "note": "height capped 14 m"
+ },
+ "place-lab-large": {
+  "out": "lab_large",
+  "turn": 0,
+  "tris": 12000,
+  "length": 45,
+  "note": "kept proportions 45 x 18.7 (plot 45 x 30)"
+ },
+ "place-chemsupplier": {
+  "out": "chem_supplier",
+  "turn": -90,
+  "tris": 8000,
+  "fit": [
+   18,
+   12
+  ],
+  "note": "orange doors front, tanks at the back"
+ },
+ "place-coca-small": {
+  "out": "coca_small",
+  "turn": 90,
+  "tris": 6000,
+  "fit": [
+   16,
+   12
+  ],
+  "height": 5.5,
+  "note": "v2; height capped 5.5 m"
+ },
+ "place-coca-medium": {
+  "out": "coca_medium",
+  "turn": 90,
+  "tris": 8000,
+  "fit": [
+   30,
+   20
+  ],
+  "height": 8,
+  "note": "height capped 8 m"
+ },
+ "place-weed-large": {
+  "out": "weed_large",
+  "turn": 180,
+  "tris": 10000,
+  "fit": [
+   45,
+   30
+  ],
+  "height": 8,
+  "note": "height capped 8 m"
+ },
+ "warehouse-wc": {
+  "out": "warehouse_wc",
+  "turn": 90,
+  "tris": 8000,
+  "fit": [
+   30,
+   20
+  ],
+  "note": "Gittan's night warehouse (30 x 20) and the chop shop (24 x 16: scale 0.8)"
+ },
+ "place-weed-medium": {
+  "out": "weed_medium",
+  "turn": 0,
+  "tris": 6000,
+  "length": 16,
+  "note": "garage row 16 m (plot 30 x 20; place it, do not stretch)"
+ },
+ "place-tram-lockup": {
+  "out": "tram_lockup",
+  "turn": 90,
+  "tris": 4000,
+  "height": 2.8,
+  "size": 512,
+  "note": "small lockup 3.4 x 3.9 x 2.8, 512 px"
+ },
+ "place-tram-backroom": {
+  "out": "tram_backroom",
+  "turn": 90,
+  "tris": 5000,
+  "height": 4.5,
+  "note": "tramadol store 2 is a ground-floor unit in the layout; baked standalone 7.5 m"
+ },
+ "place-quay": {
+  "out": "quay",
+  "turn": 0,
+  "tris": 12000,
+  "length": 40,
+  "note": "front (+Y Blender / -Z Godot) is the quay edge with fenders: face it to the WATER"
+ },
+ "shop-barber": {
+  "out": "shop_barber",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "shop-solarium": {
+  "out": "shop_solarium",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "shop-cafe": {
+  "out": "shop_cafe",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "shop-hardware": {
+  "out": "shop_hardware",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "shop-growshop": {
+  "out": "shop_growshop",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "shop-pawn": {
+  "out": "shop_pawn",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "shop-phone": {
+  "out": "shop_phone",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "shop-realestate": {
+  "out": "shop_realestate",
+  "turn": 90,
+  "tris": 3000,
+  "split": false,
+  "length": 9,
+  "slab": [
+   2.2,
+   4.6
+  ],
+  "ahead": 0.8,
+  "squash": 1.0,
+  "note": "ground-floor shopfront slice: origin on its BACK plane; put the origin on a block's front face"
+ },
+ "weapon-bandy": {
+  "out": "weapon_bandy",
+  "dir": "props",
+  "turn": 0,
+  "tris": 1500,
+  "size": 512,
+  "split": false,
+  "unwrap": "conformal",
+  "crumb": 20,
+  "length": 1.2,
+  "pca": true,
+  "flip": true,
+  "grip": "stick",
+  "note": "Tripo gave a club-like small metal head, not a curved bandy blade; tape has letter-like scribbles (invisible at game size)"
+ },
+ "weapon-pistol": {
+  "out": "weapon_pistol",
+  "dir": "props",
+  "turn": 180,
+  "tris": 2000,
+  "size": 512,
+  "split": false,
+  "unwrap": "conformal",
+  "crumb": 20,
+  "length": 0.19,
+  "grip": "pistol",
+  "note": "generic, no markings visible"
+ }
+}

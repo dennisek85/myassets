@@ -1,0 +1,12 @@
+# Engine / OS / Python noise
+.import/
+*.import
+.godot/
+.gdignore
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak

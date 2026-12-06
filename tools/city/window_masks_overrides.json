@@ -1,0 +1,4 @@
+{
+ "_about": "Fixes per surface for art_src/city/window_masks.py, after looking at docs/lookdev/window_masks/<model>_<material>.png. Keys: polarity (light | dark), min_contrast (0..1, default 0.055), skip (true: no windows), drop ([[x, y, w, h], ...] in 512 px: panes overlapping these go), add ([[x, y, w, h, look], ...], look warm | cold | dark or left out). Empty until the first run has been looked at.",
+ "_example_block_t01_front": {"polarity": "light", "drop": [[500, 120, 120, 380]], "add": [[260, 140, 20, 26, "warm"]]}
+}
